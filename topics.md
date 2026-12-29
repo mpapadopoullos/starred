@@ -216,6 +216,7 @@
 - [typescript](#typescript)
 - [ubuntu](#ubuntu)
 - [ui](#ui)
+- [vibe-coding](#vibe-coding)
 - [vpn](#vpn)
 - [vscode](#vscode)
 - [web](#web)
@@ -1897,6 +1898,7 @@
 
 ## others 
 
+- [release-engineering/rhtap-ec-policy](https://github.com/release-engineering/rhtap-ec-policy) - Repository to store data related to on premise product releases
 - [Ch0pin/rdx](https://github.com/Ch0pin/rdx) - A native APK and DEX decompiler written in Rust
 - [anomalyco/browse](https://github.com/anomalyco/browse) - Let your AI agents use your real browser: an MCP server and a Chromium extension
 - [bikini/exploitarium](https://github.com/bikini/exploitarium) - A single archive of public exploit PoCs and vulnerability research writeups. At the time I post these, none have been reported. Feel free to report them yourself and take credit for the CVE if handed 
@@ -2730,6 +2732,14 @@
 
 - [unslothai/unsloth](https://github.com/unslothai/unsloth) - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 - [rossoctl/rossoctl](https://github.com/rossoctl/rossoctl) - Main rossoctl repo - installer, UI and docs
+
+## vibe-coding 
+
+- [open-kitty/spec-kitty](https://github.com/open-kitty/spec-kitty) - Open-source CLI for spec-driven development, human-led AI collaboration and parallel agent workflows. Repository-native coordination from intent to implementation.
+- [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) - Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini C
+- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) - from vibe coding to agentic engineering - practice makes claude perfect
+- [nexu-io/open-design](https://github.com/nexu-io/open-design) - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Sha
+- [upstash/context7](https://github.com/upstash/context7) - Context7 Platform -- Up-to-date docs for AI agents
 
 ## vpn 
 
